@@ -12,6 +12,7 @@ public class AccountTest {
 		account.setCustId("A1100");
 		account.setAcctId("221-22-3477");
 		account.deposit(100000);
+		account.withdraw(1000);
 		
 		System.out.println("고객번호 = " + account.getCustId());
 		System.out.println("계좌번호 = " + account.getAcctId());
