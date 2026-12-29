@@ -8,6 +8,11 @@ public class Account {
 	//잔액
 	private int balance;
 	
+	//default constructor 
+	public Account() {
+		System.out.println(this.getClass().getName() + " 기본생성자 호출됨");
+	}
+		
 	//getter, setter method 선언
 	public String getCustId() {
 		return custId;
