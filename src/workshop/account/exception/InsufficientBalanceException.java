@@ -16,5 +16,4 @@ public class InsufficientBalanceException extends Exception{
 	public int getCurrentBalance() {
 		return currentBalance;
 	}
-
 }
