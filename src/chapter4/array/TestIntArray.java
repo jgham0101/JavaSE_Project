@@ -3,7 +3,16 @@ package chapter4.array;
 public class TestIntArray {
 
 	public static void main(String[] args) {
-		//TODO int 타입의 1차원 배열을 연습해봄 완성을 덜함
+		//int 타입의 1차원 배열을 연습해봄 완성을 덜함
+		//int 타입의 배열을 선언
+		int[] numbers = null;
+		//int 타입 배열 초기화
+		numbers = new int [10];
+		//int[] numbers = new int [10];
+		
+		numbers[0] = 10;
+		System.out.println(numbers);
+		System.out.println(numbers[0]);
 		
 		//int 타입의 배열을 선언
 		int[] nums;
