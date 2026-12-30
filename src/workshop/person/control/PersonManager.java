@@ -1,17 +1,70 @@
-package workshop.person.control;
+package workshop.person.entity;
 
-import workshop.person.entity.PersonEntity;
+public class PersonEntity {
+	private String name; 
+	private char gender;
+	private String ssn; 
+	private String address; 
+	private String phone;
+	
+	public PersonEntity() {
+		
+	}
 
-public class PersonManager {
-	public static void main(String[] args) {
-		//배열 선언 및 생성
-		PersonEntity[] persons = new PersonEntity[2];
-		
-		persons[0] = new PersonEntity("이성호","7212121028102", "인천 계양구", "032-392-2932");
-		persons[1] = new PersonEntity("김하늘","7302132363217", "서울 강동구", "02-362-1932");
-		
-		for (PersonEntity person : persons) {
-			System.out.println(person.getName() + " " + person.getGender());
+	public PersonEntity(String name, String ssn, String address, String phone) {
+		this.name = name;
+		//this.ssn = ssn;
+		setSsn(ssn);
+		this.address = address;
+		this.phone = phone;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public char getGender() {
+		return gender;
+	}
+
+	public void setGender(char gender) {
+		this.gender = gender;
+	}
+
+	public String getSsn() {
+		return ssn;
+	}
+
+	public void setSsn(String ssn) {
+		this.ssn = ssn;
+		//0501011345789
+		char genderVal = ssn.charAt(6);
+		if(genderVal == '1' || genderVal == '3') {
+			setGender('남');
+		}else { //2,4
+			setGender('여');
 		}
 	}
+
+	public String getAddress() {
+		return address;
+	}
+
+	public void setAddress(String address) {
+		this.address = address;
+	}
+
+	public String getPhone() {
+		return phone;
+	}
+
+	public void setPhone(String phone) {
+		this.phone = phone;
+	}
+		
+	
 }
