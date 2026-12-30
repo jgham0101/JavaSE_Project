@@ -14,6 +14,16 @@ public class TestIntArray {
 		System.out.println(numbers);
 		System.out.println(numbers[0]);
 		
+		System.out.println("기존 for Loop 사용");
+		for(int idx=0;idx < numbers.length;idx++) {
+			numbers[idx] = idx + 1;
+			System.out.println(numbers[idx]);
+		}
+		System.out.println("Enhanced for Loop 사용");
+		for(int val : numbers) {
+			System.out.println(val);
+		}
+		
 		//int 타입의 배열을 선언
 		int[] nums;
 		int nums2[] = {100,200,300,400,500,600};
